@@ -181,7 +181,3 @@ python ablation_gpt.py                    # → test*/results_gpt.json
 python ablation_no_attention.py           # → test*/results_noatten.json
 python ablation_no_memoryAndFeedback.py   # → test*/results_nomf.json
 ```
-
-## 许可
-
-`assets/` 中的插图来自论文，遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。代码许可：发布前待补充。

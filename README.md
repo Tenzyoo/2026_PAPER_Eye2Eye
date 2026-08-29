@@ -181,7 +181,3 @@ python ablation_gpt.py                    # → test*/results_gpt.json
 python ablation_no_attention.py           # → test*/results_noatten.json
 python ablation_no_memoryAndFeedback.py   # → test*/results_nomf.json
 ```
-
-## License
-
-Figures in `assets/` are from the paper, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code license: TODO before publishing.
