@@ -14,7 +14,7 @@
 ## 论文介绍
 
 > **Seeing Eye to Eye: Enabling Cognitive Alignment Through Shared First-Person Perspective in Human–AI Collaboration**
-> CHI 2026 · [论文（DOI: 10.1145/3772318.3791059）](https://doi.org/10.1145/3772318.3791059)
+> CHI 2026 · [论文 PDF](paper_Eye2Eye_CHI2026.pdf) · [DOI: 10.1145/3772318.3791059](https://doi.org/10.1145/3772318.3791059)
 
 <p align="center">
   <img src="assets/fig1_teaser.png" alt="Eye2Eye 协作闭环示例" width="90%">
