@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# secrets
+.env
+
+# model weights / large files
+pipeline/src/yolov8x-seg.pt
+pipeline/memoryModule/cache/
+
+# runtime-generated data (may contain participant footage)
+realtime-dialog/frames/*
+!realtime-dialog/frames/README.md
+pipeline/detected_images/*
+!pipeline/detected_images/README.md
+pipeline/cropped_images/*
+!pipeline/cropped_images/README.md
